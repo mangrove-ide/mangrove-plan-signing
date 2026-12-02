@@ -1,0 +1,5 @@
+{
+    "payload": "{\"expiresAt\":\"2027-12-02T02:25:46.106Z\",\"formatVersion\":1,\"issuedAt\":\"2026-12-02T02:25:46.106Z\",\"revokedFingerprints\":[],\"version\":1}",
+    "signature": "j5nNL2XtB2U15s/xnDUtwOMsT4YtTyQCtYdw2TquUCm9f2BGjYYjSfvc+XRCXVs3uFJUwxw0QJxpcnSxfRLBDw==",
+    "certificates": []
+}
